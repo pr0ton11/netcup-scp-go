@@ -1041,7 +1041,6 @@ type TaskInfo struct {
 	FinishedAt    *time.Time              `json:"finishedAt,omitempty"`
 	Message       *string                 `json:"message,omitempty"`
 	Name          *string                 `json:"name,omitempty"`
-	OnRollback    *bool                   `json:"onRollback,omitempty"`
 	ResponseError *ResponseError          `json:"responseError,omitempty"`
 	Result        *map[string]interface{} `json:"result,omitempty"`
 	StartedAt     *time.Time              `json:"startedAt,omitempty"`
@@ -1057,7 +1056,6 @@ type TaskInfoMinimal struct {
 	FinishedAt    *time.Time    `json:"finishedAt,omitempty"`
 	Message       *string       `json:"message,omitempty"`
 	Name          *string       `json:"name,omitempty"`
-	OnRollback    *bool         `json:"onRollback,omitempty"`
 	StartedAt     *time.Time    `json:"startedAt,omitempty"`
 	State         *TaskState    `json:"state,omitempty"`
 	TaskProgress  *TaskProgress `json:"taskProgress,omitempty"`
