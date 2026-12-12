@@ -3,7 +3,7 @@
   "info": {
     "title": "SCP (Server Control Panel) REST API",
     "description": "The version number is updated with each SCP release, regardless of whether the API has changed. Breaking changes are handled by versioning individual endpoints in the request path.",
-    "version": "2026.1204.104211"
+    "version": "2026.1211.114837"
   },
   "externalDocs": {
     "description": "netcup Forum",
@@ -5380,9 +5380,6 @@
           "message": {
             "type": "string",
             "nullable": true
-          },
-          "onRollback": {
-            "type": "boolean"
           }
         }
       },
@@ -5760,9 +5757,6 @@
           "message": {
             "type": "string",
             "nullable": true
-          },
-          "onRollback": {
-            "type": "boolean"
           },
           "steps": {
             "type": "array",
